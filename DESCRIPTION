@@ -4,7 +4,8 @@ Title: Statistical Analysis of Financial Data in R
 Version: 1.2.0
 Authors@R: c(
     person("Rene", "Carmona", email = "rcarmona@princeton.edu",
-           role = c("aut", "cre")))
+           role = c("aut", "cre")),
+    person("Michael", "Bino", role = "aut"))
 Description: Functions and data sets accompanying the book 'Statistical
     Analysis of Financial Data in R' by Rene Carmona (2014,
     <doi:10.1007/978-1-4614-8788-3>). Includes tools for heavy-tailed
