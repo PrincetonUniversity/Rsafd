@@ -119,4 +119,4 @@ docker-compose up jupyter       # Jupyter image from this checkout
 
 **CI** runs `R CMD check --as-cran` on macOS, Windows and Ubuntu with R release and oldrel-1, plus lint and the container check. Changes to `conda/` or `docker/jupyter/` also build those environments.
 
-**Releases** use `X.Y.Z`. Add a `# Rsafd X.Y.Z` section to `NEWS.md`, update the version, year and link in [Citing Rsafd](#citing-rsafd), and merge to `main`. Then run `scripts/release.sh X.Y.Z` (try `--dry-run` first). The tag triggers a full re-check, then publishes the GitHub release (source, Windows and macOS binaries, checksums) and the Jupyter image.
+**Releases** use `X.Y.Z`. Add a `# Rsafd X.Y.Z` section to `NEWS.md`, update the version, year and link in [Citing Rsafd](#citing-rsafd) and `version` and `date-released` in `CITATION.cff`, and merge to `main`. Then run `scripts/release.sh X.Y.Z` (try `--dry-run` first). The tag triggers a full re-check, then publishes the GitHub release (source, Windows and macOS binaries, checksums) and the Jupyter image.

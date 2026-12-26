@@ -60,6 +60,19 @@ if ! grep -q "^# Rsafd ${version}\$" NEWS.md; then
   exit 1
 fi
 
+# The citations are hand-maintained; stop before tagging if they still name an
+# older release, so GitHub's "Cite this repository" and the README match it.
+cff_version=$(sed -n 's/^version:[[:space:]]*//p' CITATION.cff)
+if [ "$cff_version" != "$version" ]; then
+  echo "error: CITATION.cff has version '${cff_version}'; set version: ${version} and date-released" >&2
+  exit 1
+fi
+if ! grep -q "R package version ${version}," README.md ||
+   ! grep -q "releases/tag/${tag}}" README.md; then
+  echo "error: update the version and release link in README.md's 'Citing Rsafd' section to ${version}" >&2
+  exit 1
+fi
+
 current=$(sed -n 's/^Version:[[:space:]]*//p' DESCRIPTION)
 if [ "$current" != "$version" ]; then
   if [ "$dry_run" -eq 1 ]; then
