@@ -1,3 +1,9 @@
+# Rsafd 1.2.1
+
+* Michael Bino is now listed as an author, so `citation("Rsafd")` credits
+  René Carmona and Michael Bino. The README has a new "Citing Rsafd" section
+  with a BibTeX entry. No code changes.
+
 # Rsafd 1.2.0
 
 * plot3D is now optional (Suggests). Rsafd no longer loads it, or R's tcltk,
