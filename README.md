@@ -4,6 +4,33 @@
 
 Functions and data sets for René Carmona's *Statistical Analysis of Financial Data in R*: heavy tails and extreme values (`fit.gpd`, `gev.ml`, `tailplot`), copulas (`fit.copula`, `rcopula`), smoothing (`kreg`, `kdest`), time series (`garch`, `kalman`, `sstl`), option and bond pricing (`bscall`, `isig`, `bns`), and the book's data (`DSP`, `SPFUT`, `FRWRD`, ...). See `help(package = "Rsafd")`.
 
+## Citing Rsafd
+
+For a publication list, you can use this software citation.
+
+> René Carmona and Michael Bino. *Rsafd*. R package version 1.2.0, GitHub repository, 2026. [Release `v1.2.0`](https://github.com/PrincetonUniversity/Rsafd/releases/tag/v1.2.0)
+
+For LaTeX, add this BibTeX entry to your `.bib` file.
+
+```bibtex
+@misc{rsafd,
+  author       = {Carmona, Ren{\'e} and Bino, Michael},
+  title        = {{Rsafd}},
+  year         = {2026},
+  note         = {R package version 1.2.0},
+  howpublished = {GitHub repository,
+                  \url{https://github.com/PrincetonUniversity/Rsafd/releases/tag/v1.2.0}}
+}
+```
+
+Load `\usepackage{url}` in your preamble if your template does not already
+provide `\url`, then cite the software with `\cite{rsafd}`.
+
+If you used a different release, use its version, year and release link in the
+entry. For the methods, cite Carmona's book
+[*Statistical Analysis of Financial Data in R*](https://doi.org/10.1007/978-1-4614-8788-3)
+(Springer, 2014).
+
 ## Install
 
 Choose one. Each is tested in CI on macOS (Apple Silicon), Windows and Linux.
@@ -92,4 +119,4 @@ docker-compose up jupyter       # Jupyter image from this checkout
 
 **CI** runs `R CMD check --as-cran` on macOS, Windows and Ubuntu with R release and oldrel-1, plus lint and the container check. Changes to `conda/` or `docker/jupyter/` also build those environments.
 
-**Releases** use `X.Y.Z`. Add a `# Rsafd X.Y.Z` section to `NEWS.md` and merge to `main`. Then run `scripts/release.sh X.Y.Z` (try `--dry-run` first). The tag triggers a full re-check, then publishes the GitHub release (source, Windows and macOS binaries, checksums) and the Jupyter image.
+**Releases** use `X.Y.Z`. Add a `# Rsafd X.Y.Z` section to `NEWS.md`, update the version, year and link in [Citing Rsafd](#citing-rsafd), and merge to `main`. Then run `scripts/release.sh X.Y.Z` (try `--dry-run` first). The tag triggers a full re-check, then publishes the GitHub release (source, Windows and macOS binaries, checksums) and the Jupyter image.
