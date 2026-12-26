@@ -8,7 +8,7 @@ Functions and data sets for René Carmona's *Statistical Analysis of Financial D
 
 For a publication list, you can use this software citation.
 
-> René Carmona and Michael Bino. *Rsafd*. R package version 1.2.0, GitHub repository, 2026. [Release `v1.2.0`](https://github.com/PrincetonUniversity/Rsafd/releases/tag/v1.2.0)
+> René Carmona and Michael Bino. *Rsafd*. R package version 1.2.1, GitHub repository, 2026. [Release `v1.2.1`](https://github.com/PrincetonUniversity/Rsafd/releases/tag/v1.2.1)
 
 For LaTeX, add this BibTeX entry to your `.bib` file.
 
@@ -17,9 +17,9 @@ For LaTeX, add this BibTeX entry to your `.bib` file.
   author       = {Carmona, Ren{\'e} and Bino, Michael},
   title        = {{Rsafd}},
   year         = {2026},
-  note         = {R package version 1.2.0},
+  note         = {R package version 1.2.1},
   howpublished = {GitHub repository,
-                  \url{https://github.com/PrincetonUniversity/Rsafd/releases/tag/v1.2.0}}
+                  \url{https://github.com/PrincetonUniversity/Rsafd/releases/tag/v1.2.1}}
 }
 ```
 
