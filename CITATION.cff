@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: >-
+  If you use Rsafd, please cite the software as below. For the methods,
+  please also cite the book listed under references.
+type: software
+title: Rsafd
+abstract: >-
+  Functions and data sets accompanying the book 'Statistical Analysis of
+  Financial Data in R' by René Carmona.
+authors:
+  - family-names: Carmona
+    given-names: René
+    affiliation: Princeton University
+  - family-names: Bino
+    given-names: Michael
+    affiliation: Princeton University
+version: 1.2.1
+date-released: 2026-12-26
+license: MIT
+repository-code: https://github.com/PrincetonUniversity/Rsafd
+url: https://github.com/PrincetonUniversity/Rsafd/releases/tag/v1.2.1
+keywords:
+  - R
+  - finance
+  - statistics
+  - extreme value theory
+  - copulas
+references:
+  - type: book
+    title: Statistical Analysis of Financial Data in R
+    authors:
+      - family-names: Carmona
+        given-names: René
+    year: 2014
+    edition: 2nd
+    publisher:
+      name: Springer
+    doi: 10.1007/978-1-4614-8788-3
